@@ -105,5 +105,34 @@
     "store_url": "https://fd-caro.itch.io/tavern-of-spear",
     "patreon_url": "https://patreon.com/CaroZalt",
     "gradient": "linear-gradient(135deg, #312e81 0%, #0f172a 70%, #1e1b4b 100%)"
+  },
+  {
+    "id": "project_1795976992772",
+    "name": "Flaming Flagon",
+    "developer": "kulplant",
+    "translator": "Ben the Game Translator",
+    "category": "Visual Novel",
+    "version": "v1.11.3",
+    "patch_rev": 1,
+    "size": "10.9 MB",
+    "size_en": "10.9 MB",
+    "status": "พร้อมติดตั้ง 100%",
+    "status_en": "100% Ready",
+    "statusType": "ready",
+    "is_new_update": false,
+    "tags": [
+      "บทพูดไทยครบ",
+      "ฟอนต์ไทยคมชัด",
+      "ติดตั้งง่ายในคลิกเดียว"
+    ],
+    "changelog": "• แปลเนื้อเรื่องหลักและบทสนทนาตัวละครในโรงเตี๊ยมเป็นภาษาไทย\n• ปรับแต่งเมนู UI และฟอนต์ภาษาไทยให้อ่านง่ายสบายตา\n• รองรับการคืนค่ากลับเป็นภาษาอังกฤษต้นฉบับได้ทุกเมื่อ",
+    "exe_check": "FlamingFlagon.exe",
+    "target_rpa": "game/resource1.rpa",
+    "drive_file_id": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v1.0.0/flaming_flagon_th.zip",
+    "banner_drive_id": "",
+    "icon_drive_id": "",
+    "store_url": "https://kulplant.itch.io/flaming-flagon",
+    "patreon_url": "",
+    "gradient": "linear-gradient(135deg, #312e81 0%, #0f172a 70%, #1e1b4b 100%)"
   }
 ]
