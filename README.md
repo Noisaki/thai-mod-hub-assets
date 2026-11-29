@@ -1,0 +1,1 @@
+# thai-mod-hub-assets
