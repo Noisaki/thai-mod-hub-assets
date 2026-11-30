@@ -128,7 +128,7 @@
     "changelog": "• แปลเนื้อเรื่องหลักและบทสนทนาตัวละครในโรงเตี๊ยมเป็นภาษาไทย\n• ปรับแต่งเมนู UI และฟอนต์ภาษาไทยให้อ่านง่ายสบายตา\n• รองรับการคืนค่ากลับเป็นภาษาอังกฤษต้นฉบับได้ทุกเมื่อ",
     "exe_check": "FlamingFlagon.exe",
     "target_rpa": "game/resource1.rpa",
-    "drive_file_id": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v1.0.0/flaming_flagon_1.11.3_th.vcdiff",
+    "drive_file_id": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v1.0.0/pack_ff.zip",
     "banner_drive_id": "",
     "icon_drive_id": "",
     "store_url": "https://kulplant.itch.io/flaming-flagon",
