@@ -62,13 +62,13 @@
     "changelog_en": "• Preparing Thai localization architecture and custom font integration.\n• Designed as a non-destructive Delta Patch that respects original game assets.",
     "exe_check": "ArcaneShop.exe",
     "target_rpa": "game/scripts.rpa",
-    "drive_file_id": "",
+    "drive_file_id": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v1.0.0/pack_arcaneshop.zip",
     "banner_file": "banner_arcaneshop.png",
     "icon_file": "icon_arcaneshop.png",
-    "banner_drive_id": "",
-    "icon_drive_id": "",
-    "store_url": "",
-    "patreon_url": "",
+    "banner_drive_id": "1XTDbWFGRRKTU2j8aqDIKgGovIrut8Xnw",
+    "icon_drive_id": "1IN-d1Gq4ptMOMAPBQmaw0kFZpcEzy1yS",
+    "store_url": "https://ronci14.itch.io/arcane-shop",
+    "patreon_url": "https://www.patreon.com/cw/Arcane_shop",
     "gradient": "linear-gradient(135deg, #581c87 0%, #1e1b4b 60%, #0f172a 100%)"
   },
   {
