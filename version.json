@@ -1,5 +1,5 @@
 {
-  "version": "2.1.1",
-  "exe_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v2.1.1/Thai_Mod_Hub.exe",
-  "notes": "• บังคับโหลดข้อมูลเกมให้เสร็จ 100% ก่อนเข้าหน้าหลัก\n• เพิ่มระบบแจ้งเตือนโหมดออฟไลน์เมื่อไม่มี Wi-Fi และเข้าเล่นเกมในเครื่องได้ทันที\n• ปรับโฉมปุ่มเปลี่ยนภาษาไทย ปุ่มเข้าเล่นเกม และปุ่มกู้คืนให้ชัดเจนยิ่งขึ้น"
+  "version": "2.1.2",
+  "exe_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v2.1.2/ThaiModHub.exe",
+  "notes": "• เพิ่มระบบความปลอดภัยลบเฉพาะไฟล์ม็อดตาม _manifest.json ไม่กระทบไฟล์งานหรือไฟล์ส่วนตัว\n• ป้องกันการเลือกโฟลเดอร์ระบบ/หน้า Desktop โดยไม่ได้ตั้งใจ\n• รองรับม็อดภาษาไทยเกม Arcane Shop อย่างสมบูรณ์"
 }
