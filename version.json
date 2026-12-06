@@ -1,5 +1,7 @@
 {
-  "version": "2.1.2",
-  "exe_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v2.1.2/Thai_Mod_Hub.exe",
-  "notes": "• เพิ่มระบบความปลอดภัยลบเฉพาะไฟล์ม็อดตาม _manifest.json ไม่กระทบไฟล์งานหรือไฟล์ส่วนตัว\n• ป้องกันการเลือกโฟลเดอร์ระบบ/หน้า Desktop โดยไม่ได้ตั้งใจ\n• รองรับม็อดภาษาไทยเกม Arcane Shop อย่างสมบูรณ์"
+  "version": "2.2.0",
+  "exe_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v2.2.0/Thai_Mod_Hub.exe",
+  "mac_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v2.2.0/Thai_Mod_Hub_macOS.zip",
+  "linux_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v2.2.0/Thai_Mod_Hub_Linux",
+  "notes": "• รองรับครบทั้ง Windows, macOS (.app) และ Linux\n• แก้ไขปัญหาหน้าต่างรีสตาร์ทอัปเดตบน Windows"
 }
