@@ -1,7 +1,7 @@
 {
-  "version": "2.2.0",
-  "exe_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v2.2.0/Thai_Mod_Hub.exe",
-  "mac_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v2.2.0/Thai_Mod_Hub_macOS.zip",
-  "linux_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v2.2.0/Thai_Mod_Hub_Linux",
-  "notes": "• รองรับครบทั้ง Windows, macOS (.app) และ Linux\n• แก้ไขปัญหาหน้าต่างรีสตาร์ทอัปเดตบน Windows"
+  "version": "2.3.0",
+  "exe_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v2.3.0/Thai_Mod_Hub.exe",
+  "mac_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v2.3.0/Thai_Mod_Hub_macOS.zip",
+  "linux_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v2.3.0/Thai_Mod_Hub_Linux",
+  "notes": "• เพิ่มระบบแจ้งเตือนและล็อกการติดตั้งชั่วคราวเมื่อตัวเกมต้นฉบับอัปเดตเวอร์ชันใหม่\n• เพิ่มระบบตรวจสอบเวอร์ชันไฟล์เกมอัตโนมัติ (SHA-256) ป้องกันการลงม็อดผิดเวอร์ชัน"
 }
