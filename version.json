@@ -1,5 +1,7 @@
 {
   "version": "2.3.0",
-  "exe_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v2.1.1/Thai_Mod_Hub.exe",
-  "notes": "• บังคับโหลดข้อมูลเกมให้เสร็จ 100% ก่อนเข้าหน้าหลัก\n• เพิ่มระบบแจ้งเตือนโหมดออฟไลน์เมื่อไม่มี Wi-Fi และเข้าเล่นเกมในเครื่องได้ทันที\n• ปรับโฉมปุ่มเปลี่ยนภาษาไทย ปุ่มเข้าเล่นเกม และปุ่มกู้คืนให้ชัดเจนยิ่งขึ้น"
+  "exe_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v2.3.0/Thai_Mod_Hub.exe",
+  "mac_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v2.3.0/Thai_Mod_Hub_macOS.zip",
+  "linux_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v2.3.0/Thai_Mod_Hub_Linux",
+  "notes": "• เพิ่มระบบแจ้งเตือนและเช็กเวอร์ชันเมื่อตัวเกมต้นฉบับอัปเดตใหม่\n• เพิ่มระบบตรวจสอบเวอร์ชันไฟล์เกมอัตโนมัติ (SHA-256) ป้องกันการลงม็อดผิดเวอร์ชัน"
 }
