@@ -1,6 +1,6 @@
 {
-  "version_code": 3,
-  "version_name": "v1.1.1",
-  "changelog": "• ปรับหน้าตา UI ใหม่ให้อ่านง่ายขึ้น\n• เพิ่มปุ่มคู่มือวิธีลงและคำเตือนสำคัญ",
+  "version_code": 5,
+  "version_name": "v1.2.1",
+  "changelog": "• ปรับหน้าตา UI ใหม่สไตล์ Store เพิ่มช่องค้นหาและตัวกรอง Android / PC\n• เพิ่มคู่มือวิธีลงแบบ 3 ขั้นตอน (Bottom Sheet) และแถบ Progress Bar\n• แก้ปัญหาเกมที่เก็บไฟล์ทั้งหมดใน tl/thai/ ไม่โหลดภาษาไทยอัตโนมัติ\n• ปรับปุ่มเป็น 1. โหลดเกม / 2. แพตช์ไทย พร้อมตรวจจับไฟล์ใน Downloads",
   "apk_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v1.0.0/Thai_Mod_Hub_Android.apk"
 }
