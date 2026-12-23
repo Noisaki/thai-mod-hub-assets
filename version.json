@@ -1,7 +1,7 @@
 {
-  "version": "2.3.0",
-  "exe_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v2.3.0/Thai_Mod_Hub.exe",
-  "mac_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v2.3.0/Thai_Mod_Hub_macOS.zip",
-  "linux_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v2.3.0/Thai_Mod_Hub_Linux",
-  "notes": "• เพิ่มระบบแจ้งเตือนและเช็กเวอร์ชันเมื่อตัวเกมต้นฉบับอัปเดตใหม่\n• เพิ่มระบบตรวจสอบเวอร์ชันไฟล์เกมอัตโนมัติ (SHA-256) ป้องกันการลงม็อดผิดเวอร์ชัน"
+  "version": "2.3.1",
+  "exe_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v2.3.1/Thai_Mod_Hub.exe",
+  "linux_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v2.3.1/Thai_Mod_Hub_Linux",
+  "mac_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v2.3.1/Thai_Mod_Hub_macOS.zip",
+  "notes": "- แก้ไขปุ่มกู้คืนต้นฉบับ (EN) ให้ลบโฟลเดอร์ game/tl/thai และไฟล์ .rpyc ออกหมดจด\n- ล้าง game/tl/thai เก่าก่อนติดตั้งแพ็กม็อดใหม่เพื่อกัน .rpyc ตกค้าง\n- แก้ไข CSS และอัปเดตเวอร์ชันเป็น v2.3.1"
 }
