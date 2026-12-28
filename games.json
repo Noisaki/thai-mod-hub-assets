@@ -168,6 +168,8 @@
     "exe_check": "SmokeRoomHolidays.exe",
     "target_rpa": "game/scripts.rpa",
     "drive_file_id": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v1.0.0/SmokeRoomHolidays.zip",
+    "android_apk_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v1.0.0/SmokeRoomHolidays_TH.apk",
+    "android_size": "202 MB",
     "banner_file": "banner_smokeroomholidays.jpg",
     "icon_file": "icon_smokeroomholidays.png.jpg",
     "banner_drive_id": "https://raw.githubusercontent.com/Noisaki/thai-mod-hub-assets/main/images/banner_smokeroomholidays.jpg",
