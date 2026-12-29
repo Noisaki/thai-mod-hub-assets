@@ -124,6 +124,8 @@
     "status_en": "v1.11.3 Only (Update Pending)",
     "statusType": "ready",
     "is_new_update": false,
+    "version_warning": true,
+    "has_dev_update": true,
     "tags": [
       "⚠️ รองรับเฉพาะ v1.11.3",
       "กำลังรออัปเดต",
