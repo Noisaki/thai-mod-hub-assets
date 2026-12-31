@@ -1,6 +1,6 @@
 {
-  "version_code": 7,
-  "version_name": "v1.2.3",
-  "changelog": "• อัปเดตเป็น v1.2.3\n• แก้ไขปัญหาการลงนามไฟล์ APK (Keystore) และเพิ่มความเข้ากันได้กับ Android รุ่นเก่า\n• ปรับปรุงความเสถียรในการแพตช์เกม",
+  "version_code": 8,
+  "version_name": "v1.2.4",
+  "changelog": "• อัปเดตเป็น v1.2.4\n• ปรับหน้าต่างเลือกไฟล์ .apk เป็น BottomSheetDialog ดีไซน์ใหม่ เข้ากับธีมแอป\n• ปรับปรุงความสวยงามและการแสดงผลบนหน้าจอขนาดเล็ก",
   "apk_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/2.4.1/Thai_Mod_Hub_Android.apk"
 }
