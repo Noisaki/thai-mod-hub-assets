@@ -1,7 +1,7 @@
 {
-  "version": "2.4.1",
-  "exe_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/2.4.1/Thai_Mod_Hub.exe",
-  "linux_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/2.4.1/Thai_Mod_Hub_Linux",
-  "mac_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/2.4.1/Thai_Mod_Hub_macOS.zip",
-  "notes": "- อัปเดตเป็น v2.4.1 แก้ไขปัญหาการโหลดรูปหน้าปก และปรับปรุงการทำงานให้เสถียรขึ้น อัปเดทธีมคริสต์มาส"
+  "version": "2.4.2",
+  "exe_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v2.4.2/Thai_Mod_Hub.exe",
+  "linux_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v2.4.2/Thai_Mod_Hub_Linux",
+  "mac_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v2.4.2/Thai_Mod_Hub_macOS.zip",
+  "notes": "• อัปเดตเป็น v2.4.2\n• นำธีมคริสต์มาสและเอฟเฟกต์หิมะออก กลับสู่หน้าตาปกติของโปรแกรม\n• เพิ่มหน้าต่างรายละเอียดเกม (บันทึกการอัปเดต, เครดิตผู้พัฒนา/ผู้แปล, ลิงก์ที่เกี่ยวข้อง และป้ายเตือนเนื้อหา 18+)\n• เพิ่มปุ่มติดตั้ง/อัปเดต/เข้าเล่นเกมภายในหน้าต่างรายละเอียด พร้อมการ์ดเสนอชื่อเกมท้ายแถว\n• ปรับปรุงชื่อเกมยาวให้แสดงได้ 2 บรรทัดไม่ตัดคำกลางอากาศ\n• อัปเกรดระบบจัดการเวอร์ชันอัตโนมัติ (Auto-Version)"
 }
