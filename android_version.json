@@ -1,6 +1,6 @@
 {
-  "version_code": 9,
-  "version_name": "v1.2.5",
-  "changelog": "• อัปเดตเป็น v1.2.5\n• ปรับหน้าต่างเลือกไฟล์ .apk เป็น BottomSheetDialog ดีไซน์ใหม่ เข้ากับธีมแอป\n• ปรับปรุงความสวยงามและการแสดงผลบนหน้าจอขนาดเล็ก",
+  "version_code": 10,
+  "version_name": "v1.2.6",
+  "changelog": "• อัปเดตเป็น v1.2.6\n• เพิ่มตัวเลือก \"แยกแอปคู่ขนาน (ไม่ทับตัวเดิม/Patreon)\" เปลี่ยนแพ็กเกจเป็น .th และเติม (TH) ท้ายชื่อแอป เพื่อให้ติดตั้งม็อดภาษาไทยคู่กับตัวเกมต้นฉบับได้โดยไม่ต้องลบแอปเดิม\n• ปรับปรุงเสถียรภาพการแพตช์และลงนาม APK",
   "apk_url": "https://github.com/Noisaki/thai-mod-hub-assets/releases/download/v2.4.2/Thai_Mod_Hub_Android.apk"
 }
